@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# 浏览器配置（包含登录状态，不能上传）
+douyin-auto/chrome_profile/
+douyin-auto-playwright/browser_data/
+
+# chromedriver（自动下载）
+douyin-auto/drivers/
+douyin-auto-playwright/libs/
+
+# 依赖库（太大）
+douyin-auto/libs/
+douyin-auto-playwright/libs/
+
+# 截图（调试用）
+douyin-auto/screenshots/
+
+# 素材文件（图片太大）
+素材/作品素材内容/
+
+# 旧文件
+douyin-auto/素材/
+douyin-auto/__pycache__/
+douyin-auto-playwright/__pycache__/
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
